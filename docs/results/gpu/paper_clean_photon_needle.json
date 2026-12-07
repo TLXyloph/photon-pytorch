@@ -1,0 +1,50 @@
+{
+  "suite": "clean_photon_needle_conv4",
+  "gpu": "NVIDIA H200",
+  "steps": 800,
+  "seq_len": 512,
+  "results": [
+    {
+      "name": "dense_token_baseline",
+      "total_params": 2534400,
+      "val_needle_acc": 0.2894,
+      "chance": 0.0625,
+      "train_seconds": 17.27
+    },
+    {
+      "name": "looped_ssa_token",
+      "total_params": 960576,
+      "val_needle_acc": 0.3047,
+      "chance": 0.0625,
+      "train_seconds": 37.69
+    },
+    {
+      "name": "photon_4x4_standard",
+      "total_params": 3194112,
+      "val_needle_acc": 0.0671,
+      "chance": 0.0625,
+      "train_seconds": 20.48
+    },
+    {
+      "name": "photon_looped_ssa",
+      "total_params": 2001792,
+      "val_needle_acc": 0.0674,
+      "chance": 0.0625,
+      "train_seconds": 26.29
+    },
+    {
+      "name": "photon_bypass_k1_ssa",
+      "total_params": 2051520,
+      "val_needle_acc": 0.0674,
+      "chance": 0.0625,
+      "train_seconds": 29.99
+    },
+    {
+      "name": "photon_bypass_conv4_ssa",
+      "total_params": 2052480,
+      "val_needle_acc": 0.1383,
+      "chance": 0.0625,
+      "train_seconds": 29.23
+    }
+  ]
+}

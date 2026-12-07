@@ -1,0 +1,23 @@
+{
+  "project": "photon-pytorch",
+  "local_hardware": {
+    "device": "Apple M3 Pro (18GB Unified Memory)",
+    "backend": "mps_or_cpu"
+  },
+  "photon_local": {
+    "vocab_size": 256,
+    "d_model": 192,
+    "intermediate_size": 512,
+    "n_heads": 6,
+    "enc_layers_per_level": 2,
+    "dec_layers_per_level": 2,
+    "chunk_configs": [[2, 2], [4, 4]],
+    "converter_prefix_len": 2,
+    "alpha_values": [0.0, 0.1, 0.3],
+    "pf_prompt_len": 512,
+    "pf_gen_len": 32,
+    "de_prompt_len": 32,
+    "de_gen_len": 256,
+    "batch_sizes": [1, 8, 32]
+  }
+}
